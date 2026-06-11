@@ -1,0 +1,48 @@
+.........Console Logs.........
+
+2026-06-01T08:04:56.190Z INFO webdriver: Initiate new session using the WebDriver protocol
+2026-06-01T08:04:57.205Z INFO webdriver: Using Chromedriver v148.0.7778.181 from cache directory C:\WINDOWS\TEMP
+2026-06-01T08:04:57.428Z INFO chromedriver: Starting ChromeDriver 148.0.7778.181 (0d6967c79194284be94634e4e3204b1edb866f83-refs/branch-heads/7778@{#3199}) on port 61702
+2026-06-01T08:04:57.429Z INFO chromedriver: Remote connections are allowed by an allowlist (0.0.0.0).
+2026-06-01T08:04:57.429Z INFO chromedriver: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+2026-06-01T08:04:57.442Z INFO chromedriver: ChromeDriver was started successfully on port 61702.
+2026-06-01T08:04:57.537Z INFO @wdio/utils: Started Chromedriver v148.0.7778.181 with params --port=61702 --allowed-origins=* --allowed-ips=0.0.0.0 in 381ms on port 61702
+2026-06-01T08:04:57.544Z INFO webdriver: [POST] http://localhost:61702/session
+2026-06-01T08:04:59.373Z INFO webdriver: Register BiDi handler for session with id 266a08736593726c4eba0507ce3795e4
+2026-06-01T08:04:59.374Z INFO webdriver: Connecting to webSocketUrl ws://127.0.0.1:61702/session/266a08736593726c4eba0507ce3795e4
+2026-06-01T08:04:59.419Z INFO webdriver: Connected to Bidi protocol at ws://127.0.0.1:61702/session/266a08736593726c4eba0507ce3795e4
+2026-06-01T08:04:59.419Z INFO webdriver: Connected to WebDriver Bidi interface at ws://127.0.0.1:61702/session/266a08736593726c4eba0507ce3795e4
+2026-06-01T08:04:59.422Z INFO webdriver: COMMAND getWindowHandle()
+2026-06-01T08:04:59.425Z INFO webdriver: BIDI COMMAND browsingContext.getTree {}
+2026-06-01T08:04:59.429Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.contextCreated"]}
+2026-06-01T08:04:59.431Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["log.entryAdded","browsingContext.navigationStarted"]}
+2026-06-01T08:04:59.432Z INFO webdriver: BIDI COMMAND script.addPreloadScript { functionDeclaration: <PreloadScript[1319 bytes]>, contexts: undefined }
+2026-06-01T08:04:59.433Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.navigationStarted","browsingContext.fragmentNavigated","network.responseCompleted","network.beforeRequestSent","network.fetchError"]}
+2026-06-01T08:04:59.433Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.userPromptOpened"]}
+2026-06-01T08:04:59.434Z INFO webdriver: BIDI COMMAND session.subscribe {"events":["browsingContext.navigationStarted"]}
+2026-06-01T08:04:59.436Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/window
+2026-06-01T08:04:59.460Z INFO webdriver: RESULT B2510E21068E040C7809068A9BDA2F7A
+2026-06-01T08:04:59.466Z INFO webdriver: BIDI RESULT {"id":1,"result":{"contexts":[{"children":[],"clientWindow":"768183375","context":"B2510E21068E040C7809068A9BDA2F7A","originalOpener":null,"parent":null,"url":"about:blank","userContext":"default"}]},"type":"success"}
+2026-06-01T08:04:59.468Z INFO webdriverio:PolyfillManager: Adding polyfill script to context with id B2510E21068E040C7809068A9BDA2F7A
+2026-06-01T08:04:59.468Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[443 bytes] webdriverioPolyfill>","target":{"children":[],"clientWindow":"768183375","context":"B2510E21068E040C7809068A9BDA2F7A","originalOpener":null,"parent":null,"url":"about:blank","userContext":"default"},"awaitPromise":false}
+2026-06-01T08:04:59.468Z INFO webdriver: BIDI COMMAND script.addPreloadScript { functionDeclaration: <PreloadScript[443 bytes]>, contexts: ["B2510E21068E040C7809068A9BDA2F7A"] }
+2026-06-01T08:04:59.471Z INFO webdriver: BIDI RESULT {"id":2,"result":{"subscription":"1d288631-a0dc-4c4e-8103-9d10537c4d14"},"type":"success"}
+2026-06-01T08:04:59.472Z INFO webdriver: BIDI RESULT {"id":3,"result":{"subscription":"4035a378-4239-4616-8aa1-d4f70e419b30"},"type":"success"}
+2026-06-01T08:04:59.475Z INFO webdriver: BIDI RESULT {"id":5,"result":{"subscription":"a834abda-51bb-417b-b767-11f9d15f6631"},"type":"success"}
+2026-06-01T08:04:59.476Z INFO webdriver: BIDI RESULT {"id":6,"result":{"subscription":"6b7585c2-69d3-4e0c-9e8f-28cbf0d06900"},"type":"success"}
+2026-06-01T08:04:59.477Z INFO webdriver: BIDI RESULT {"id":4,"result":{"script":"8b5a267c-a2d6-451a-b24f-828c44ab7a52"},"type":"success"}
+2026-06-01T08:04:59.477Z INFO webdriver: BIDI RESULT {"id":7,"result":{"subscription":"1e1f0f72-b8f3-4456-b6c4-15a6465e2714"},"type":"success"}
+2026-06-01T08:04:59.479Z INFO webdriver: BIDI RESULT {"id":8,"result":{"realm":"-5128871444296330251.-3812233468682976670","result":{"type":"undefined"},"type":"success"},"type":"success"}
+2026-06-01T08:04:59.480Z INFO webdriver: BIDI RESULT {"id":9,"result":{"script":"c2122faf-68ba-4304-9898-78f6b1b57adc"},"type":"success"}
+2026-06-01T08:04:59.481Z INFO @wdio/visual-service: Adding commands to global browser
+2026-06-01T08:04:59.482Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[161 bytes] anonymous>","awaitPromise":true,"arguments":[],"target":{"context":"B2510E21068E040C7809068A9BDA2F7A"}}
+2026-06-01T08:04:59.487Z INFO webdriver: BIDI RESULT {"id":10,"result":{"realm":"-5128871444296330251.-3812233468682976670","result":{"type":"number","value":1},"type":"success"},"type":"success"}
+2026-06-01T08:04:59.488Z INFO @wdio/visual-service: Adding element command "saveElement" to browser object
+2026-06-01T08:04:59.489Z INFO @wdio/visual-service: Adding element command "checkElement" to browser object
+2026-06-01T08:04:59.489Z INFO @wdio/visual-service: Adding browser command "saveScreen" to browser object
+2026-06-01T08:04:59.489Z INFO @wdio/visual-service: Adding browser command "saveFullPageScreen" to browser object
+2026-06-01T08:04:59.490Z INFO @wdio/visual-service: Adding browser command "saveTabbablePage" to browser object
+2026-06-01T08:04:59.490Z INFO @wdio/visual-service: Adding browser command "checkScreen" to browser object
+2026-06-01T08:04:59.490Z INFO @wdio/visual-service: Adding browser command "checkFullPageScreen" to browser object
+2026-06-01T08:04:59.490Z INFO @wdio/visual-service: Adding browser command "checkTabbablePage" to browser object
+2026-06-01T08:04:59.490Z INFO @wdio/visual-service: Adding browser command "waitForStorybookComponentToBeLoaded" to browser object

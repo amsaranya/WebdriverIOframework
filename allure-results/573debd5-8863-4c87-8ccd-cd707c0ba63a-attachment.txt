@@ -1,0 +1,86 @@
+.........Console Logs.........
+
+2026-06-01T08:05:22.538Z INFO webdriver: BIDI COMMAND browsingContext.navigate {"context":"B2510E21068E040C7809068A9BDA2F7A","url":"https://rahulshettyacademy.com/loginpagePractise/","wait":"complete"}
+2026-06-01T08:05:22.948Z INFO webdriver: BIDI RESULT {"id":35,"result":{"navigation":"ee9951aa-6035-4f60-9dfe-758d8088c308","url":"https://rahulshettyacademy.com/loginpagePractise/"},"type":"success"}
+2026-06-01T08:05:22.949Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"#username"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:22.954Z INFO webdriver: BIDI RESULT {"id":36,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.234","type":"node","value":{"attributes":{"class":"form-control","id":"username","name":"username","type":"text"},"childNodeCount":0,"localName":"input","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.244","type":"node","value":{"childNodeCount":1,"mode":"closed","nodeType":11}}}}]},"type":"success"}
+2026-06-01T08:05:22.957Z INFO webdriver: COMMAND elementClear("f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.234")
+2026-06-01T08:05:22.957Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.234/clear
+2026-06-01T08:05:22.957Z INFO webdriver: DATA {}
+2026-06-01T08:05:22.994Z INFO webdriver: RESULT null
+2026-06-01T08:05:22.995Z INFO webdriver: COMMAND elementSendKeys("f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.234", "rahulshettyacademy")
+2026-06-01T08:05:22.995Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.234/value
+2026-06-01T08:05:22.995Z INFO webdriver: DATA {"text":"rahulshettyacademy"}
+2026-06-01T08:05:23.073Z INFO webdriver: RESULT null
+2026-06-01T08:05:23.073Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"xpath","value":"//input[@id='password']"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:23.076Z INFO webdriver: BIDI RESULT {"id":37,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.235","type":"node","value":{"attributes":{"class":"form-control","id":"password","name":"password","type":"password"},"childNodeCount":0,"localName":"input","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.246","type":"node","value":{"childNodeCount":1,"mode":"closed","nodeType":11}}}}]},"type":"success"}
+2026-06-01T08:05:23.079Z INFO webdriver: COMMAND elementClear("f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.235")
+2026-06-01T08:05:23.079Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.235/clear
+2026-06-01T08:05:23.079Z INFO webdriver: DATA {}
+2026-06-01T08:05:23.109Z INFO webdriver: RESULT null
+2026-06-01T08:05:23.109Z INFO webdriver: COMMAND elementSendKeys("f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.235", "Learning@830$3mK2")
+2026-06-01T08:05:23.109Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.235/value
+2026-06-01T08:05:23.109Z INFO webdriver: DATA {"text":"Learning@830$3mK2"}
+2026-06-01T08:05:23.210Z INFO webdriver: RESULT null
+2026-06-01T08:05:23.211Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"input[id='signInBtn']"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:23.215Z INFO webdriver: BIDI RESULT {"id":38,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.240","type":"node","value":{"attributes":{"class":"btn btn-info btn-md","id":"signInBtn","name":"signin","type":"submit","value":"Sign In"},"childNodeCount":0,"localName":"input","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.247","type":"node","value":{"childNodeCount":1,"mode":"closed","nodeType":11}}}}]},"type":"success"}
+2026-06-01T08:05:23.217Z INFO webdriver: COMMAND elementClick("f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.240")
+2026-06-01T08:05:23.217Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.1908F0E19CECA7D1A2A2374B96026124.e.240/click
+2026-06-01T08:05:23.217Z INFO webdriver: DATA {}
+2026-06-01T08:05:23.334Z INFO webdriver: RESULT null
+2026-06-01T08:05:26.337Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"li[class='nav-item active']"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:26.345Z INFO webdriver: BIDI RESULT {"id":39,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257","type":"node","value":{"attributes":{"class":"nav-item active"},"childNodeCount":4,"localName":"li","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:26.349Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"li[class='nav-item active']"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:26.354Z INFO webdriver: BIDI RESULT {"id":40,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257","type":"node","value":{"attributes":{"class":"nav-item active"},"childNodeCount":4,"localName":"li","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:26.358Z INFO webdriver: COMMAND getElementTagName("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257")
+2026-06-01T08:05:26.358Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257/name
+2026-06-01T08:05:26.367Z INFO webdriver: RESULT li
+2026-06-01T08:05:26.368Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"xpath","value":"(//p[@class='card-text'])[1]"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:26.372Z INFO webdriver: BIDI RESULT {"id":41,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.258","type":"node","value":{"attributes":{"class":"card-text"},"childNodeCount":1,"localName":"p","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:26.376Z INFO webdriver: COMMAND getElementRect("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.258")
+2026-06-01T08:05:26.376Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.258/rect
+2026-06-01T08:05:26.384Z INFO webdriver: RESULT { height: 72, width: 288, x: 162.5, y: 1146.640625 }
+2026-06-01T08:05:26.385Z INFO webdriver: COMMAND getWindowRect()
+2026-06-01T08:05:26.385Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/window/rect
+2026-06-01T08:05:26.388Z INFO webdriver: RESULT { height: 748, width: 1004, x: 10, y: 10 }
+2026-06-01T08:05:26.389Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[161 bytes] anonymous>","awaitPromise":true,"arguments":[],"target":{"context":"B2510E21068E040C7809068A9BDA2F7A"}}
+2026-06-01T08:05:26.391Z INFO webdriver: BIDI RESULT {"id":42,"result":{"realm":"7197407040675949143.-50000893090845696","result":{"type":"array","value":[{"type":"number","value":0},{"type":"number","value":0}]},"type":"success"},"type":"success"}
+2026-06-01T08:05:26.392Z INFO webdriver: COMMAND performActions(<object>)
+2026-06-01T08:05:26.392Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/actions
+2026-06-01T08:05:26.392Z INFO webdriver: DATA {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":-716,"y":701,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.258"}}]}]}
+2026-06-01T08:05:26.401Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[154 bytes] anonymous>","awaitPromise":true,"arguments":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.258"},{"type":"object","value":[["block",{"type":"string","value":"start"}],["inline",{"type":"string","value":"nearest"}]]}],"target":{"context":"B2510E21068E040C7809068A9BDA2F7A"}}
+2026-06-01T08:05:26.410Z INFO webdriver: BIDI RESULT {"id":43,"result":{"realm":"7197407040675949143.-50000893090845696","result":{"type":"undefined"},"type":"success"},"type":"success"}
+2026-06-01T08:05:26.410Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"div[class='card h-100'] div h4"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:26.413Z INFO webdriver: BIDI RESULT {"id":44,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.260","type":"node","value":{"attributes":{"class":"card-title"},"childNodeCount":3,"localName":"h4","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}},{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.261","type":"node","value":{"attributes":{"class":"card-title"},"childNodeCount":3,"localName":"h4","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}},{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.262","type":"node","value":{"attributes":{"class":"card-title"},"childNodeCount":3,"localName":"h4","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}},{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.263","type":"node","value":{"attributes":{"class":"card-title"},"childNodeCount":3,"localName":"h4","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:26.421Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"div[class='card-footer'] button"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:26.425Z INFO webdriver: BIDI RESULT {"id":45,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.264","type":"node","value":{"attributes":{"class":"btn btn-info"},"childNodeCount":2,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}},{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.265","type":"node","value":{"attributes":{"class":"btn btn-info"},"childNodeCount":2,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}},{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.266","type":"node","value":{"attributes":{"class":"btn btn-info"},"childNodeCount":2,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}},{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.267","type":"node","value":{"attributes":{"class":"btn btn-info"},"childNodeCount":2,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:26.433Z INFO webdriver: COMMAND getElementText("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.260")
+2026-06-01T08:05:26.433Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.260/text
+2026-06-01T08:05:26.445Z INFO webdriver: RESULT iphone X
+adding product: iphone X
+2026-06-01T08:05:26.446Z INFO webdriver: COMMAND elementClick("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.264")
+2026-06-01T08:05:26.446Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.264/click
+2026-06-01T08:05:26.446Z INFO webdriver: DATA {}
+2026-06-01T08:05:26.504Z INFO webdriver: RESULT null
+2026-06-01T08:05:26.504Z INFO webdriver: COMMAND getElementText("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.261")
+2026-06-01T08:05:26.504Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.261/text
+2026-06-01T08:05:26.513Z INFO webdriver: RESULT Samsung Note 8
+2026-06-01T08:05:26.513Z INFO webdriver: COMMAND getElementText("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.262")
+2026-06-01T08:05:26.513Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.262/text
+2026-06-01T08:05:26.520Z INFO webdriver: RESULT Nokia Edge
+adding product: Nokia Edge
+2026-06-01T08:05:26.521Z INFO webdriver: COMMAND elementClick("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.266")
+2026-06-01T08:05:26.521Z INFO webdriver: [POST] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.266/click
+2026-06-01T08:05:26.521Z INFO webdriver: DATA {}
+2026-06-01T08:05:26.571Z INFO webdriver: RESULT null
+2026-06-01T08:05:26.571Z INFO webdriver: COMMAND getElementText("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.263")
+2026-06-01T08:05:26.571Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.263/text
+2026-06-01T08:05:26.584Z INFO webdriver: RESULT Blackberry
+2026-06-01T08:05:26.584Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"li[class='nav-item active']"},"context":"B2510E21068E040C7809068A9BDA2F7A"}
+2026-06-01T08:05:26.587Z INFO webdriver: BIDI RESULT {"id":46,"result":{"nodes":[{"sharedId":"f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257","type":"node","value":{"attributes":{"class":"nav-item active"},"childNodeCount":4,"localName":"li","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:26.588Z INFO webdriver: COMMAND getElementText("f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257")
+2026-06-01T08:05:26.588Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/element/f.B2510E21068E040C7809068A9BDA2F7A.d.C8A688E1194D0E692F5F800DF5F433C5.e.257/text
+2026-06-01T08:05:26.598Z INFO webdriver: RESULT 
+2026-06-01T08:05:32.606Z INFO webdriver: COMMAND takeScreenshot()
+2026-06-01T08:05:32.607Z INFO webdriver: [GET] http://localhost:61702/session/266a08736593726c4eba0507ce3795e4/screenshot
+2026-06-01T08:05:32.670Z INFO webdriver: RESULT iVBORw0KGgoAAAANSUhEUgAAA9wAAAJZCAIAAADUOKqVAAAQAElEQVR4nOx9B...

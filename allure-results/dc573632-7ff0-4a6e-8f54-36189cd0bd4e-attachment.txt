@@ -1,0 +1,27 @@
+.........Console Logs.........
+
+2026-06-01T08:04:59.705Z INFO webdriver: BIDI COMMAND browsingContext.navigate {"context":"5E442BC4F987F19CD1D7FC1DBB2C4AED","url":"https://only-testing-blog.blogspot.com/2014/09/selectable.html","wait":"complete"}
+2026-06-01T08:05:03.503Z INFO webdriver: BIDI RESULT {"id":11,"result":{"navigation":"9e040103-27b9-4262-985c-50cbee690147","url":"https://only-testing-blog.blogspot.com/2014/09/selectable.html"},"type":"success"}
+2026-06-01T08:05:03.505Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"button"},"context":"5E442BC4F987F19CD1D7FC1DBB2C4AED"}
+2026-06-01T08:05:03.511Z INFO webdriver: BIDI RESULT {"id":12,"result":{"nodes":[{"sharedId":"f.5E442BC4F987F19CD1D7FC1DBB2C4AED.d.799C2984AB1E142E9E83210133A36D4C.e.24","type":"node","value":{"attributes":{"ondblclick":"myFunction()"},"childNodeCount":1,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:03.517Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[478 bytes] anonymous>","awaitPromise":true,"arguments":[{"sharedId":"f.5E442BC4F987F19CD1D7FC1DBB2C4AED.d.799C2984AB1E142E9E83210133A36D4C.e.24"}],"target":{"context":"5E442BC4F987F19CD1D7FC1DBB2C4AED"}}
+2026-06-01T08:05:03.518Z INFO webdriver: BIDI COMMAND script.callFunction {"functionDeclaration":"<Function[279 bytes] checkVisibility>","awaitPromise":true,"arguments":[{"sharedId":"f.5E442BC4F987F19CD1D7FC1DBB2C4AED.d.799C2984AB1E142E9E83210133A36D4C.e.24"},{"type":"object","value":[["withinViewport",{"type":"boolean","value":false}],["contentVisibilityAuto",{"type":"boolean","value":true}],["opacityProperty",{"type":"boolean","value":true}],["visibilityProperty",{"type":"boolean","value":true}]]}],"target":{"context":"5E442BC4F987F19CD1D7FC1DBB2C4AED"}}
+2026-06-01T08:05:03.535Z INFO webdriver: BIDI RESULT {"id":13,"result":{"realm":"-574024015581956335.-4385516293171280290","result":{"type":"object","value":[["value",{"type":"string","value":"inline-block"}]]},"type":"success"},"type":"success"}
+2026-06-01T08:05:03.536Z INFO webdriver: BIDI RESULT {"id":14,"result":{"realm":"-574024015581956335.-4385516293171280290","result":{"type":"boolean","value":true},"type":"success"},"type":"success"}
+2026-06-01T08:05:06.545Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"button"},"context":"5E442BC4F987F19CD1D7FC1DBB2C4AED"}
+2026-06-01T08:05:06.549Z INFO webdriver: BIDI RESULT {"id":15,"result":{"nodes":[{"sharedId":"f.5E442BC4F987F19CD1D7FC1DBB2C4AED.d.799C2984AB1E142E9E83210133A36D4C.e.24","type":"node","value":{"attributes":{"ondblclick":"myFunction()"},"childNodeCount":1,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-06-01T08:05:06.557Z INFO webdriver: COMMAND performActions(<object>)
+2026-06-01T08:05:06.558Z INFO webdriver: [POST] http://localhost:63717/session/7ecef929f3715c5a0a14652708e3db27/actions
+2026-06-01T08:05:06.558Z INFO webdriver: DATA {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.5E442BC4F987F19CD1D7FC1DBB2C4AED.d.799C2984AB1E142E9E83210133A36D4C.e.24"}},{"type":"pointerDown","button":0},{"type":"pointerUp","button":0},{"type":"pause","duration":10},{"type":"pointerDown","button":0},{"type":"pointerUp","button":0}]}]}
+2026-06-01T08:05:06.713Z INFO webdriver: BIDI COMMAND browsingContext.handleUserPrompt {"accept":false,"context":"5E442BC4F987F19CD1D7FC1DBB2C4AED"}
+2026-06-01T08:05:06.715Z INFO webdriver: RESULT null
+2026-06-01T08:05:06.716Z INFO webdriver: COMMAND releaseActions()
+2026-06-01T08:05:06.716Z INFO webdriver: [DELETE] http://localhost:63717/session/7ecef929f3715c5a0a14652708e3db27/actions
+2026-06-01T08:05:06.722Z INFO webdriver: BIDI RESULT {"id":16,"result":{},"type":"success"}
+2026-06-01T08:05:06.723Z INFO webdriver: RESULT null
+2026-06-01T08:05:09.736Z INFO webdriver: COMMAND isAlertOpen()
+2026-06-01T08:05:09.736Z INFO webdriver: [GET] http://localhost:63717/session/7ecef929f3715c5a0a14652708e3db27/alert
+2026-06-01T08:05:09.741Z INFO webdriver: RESULT false
+2026-06-01T08:05:09.766Z INFO webdriver: COMMAND takeScreenshot()
+2026-06-01T08:05:09.767Z INFO webdriver: [GET] http://localhost:63717/session/7ecef929f3715c5a0a14652708e3db27/screenshot
+2026-06-01T08:05:09.797Z INFO webdriver: RESULT iVBORw0KGgoAAAANSUhEUgAAA9wAAAJZCAIAAADUOKqVAAAQAElEQVR4nOzdB...
